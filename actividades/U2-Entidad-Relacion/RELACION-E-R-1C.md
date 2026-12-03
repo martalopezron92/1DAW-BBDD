@@ -70,7 +70,7 @@ Una empresa necesita organizar la siguiente información referente a su organiza
  
 * Se desea mantener también información sobre las habilidades de los empleados (por ejemplo,mercadotecnia, trato con el cliente, fresador, operador de telefonía, etc…). Cada habilidad tendrá una descripción y un código.
  
-Sobre este supuesto diseñar el modelo E/R y el modelo relacional teniendo en cuenta los siguientes aspectos.
+Sobre este supuesto diseñar el modelo E/R teniendo en cuenta los siguientes aspectos.
  
 * Un empleado está asignado a un único departamento. Un departamento estará compuesto por uno o más empleados.
  
@@ -78,8 +78,8 @@ Sobre este supuesto diseñar el modelo E/R y el modelo relacional teniendo en cu
  
 * Un empleado puede tener varios hijos.
  
-*Un empleado puede tener varias habilidades, y una misma habilidad puede ser poseída por empleados diferentes.
+* Un empleado puede tener varias habilidades, y una misma habilidad puede ser poseída por empleados diferentes.
  
-*Un centro de trabajo es dirigido por un empleado. Un mismo empleado puede dirigir centros de trabajo distintos.
+* Un centro de trabajo es dirigido por un empleado. Un mismo empleado puede dirigir centros de trabajo distintos.
  
  
